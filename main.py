@@ -33,4 +33,4 @@ try:
     print(rectangle_area(5, 3))
     print(rectangle_area(-2, 4))
 except ValueError as e:
-    print("Greška:", e)
+    print("Greska:", e)
